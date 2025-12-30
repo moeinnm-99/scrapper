@@ -1,0 +1,5 @@
+Flask==2.3.3
+Werkzeug==2.3.7
+plotly==5.17.0
+requests==2.31.0
+beautifulsoup4==4.12.2

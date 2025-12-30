@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محصولات ALOCK - قفل‌های هوشمند</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=IranSans&family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- نوار هدر -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/alock-logo.png" alt="ALOCK Logo">
+                        <span>ALOCK</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="products.html" class="active">محصولات</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- بخش هیرو محصولات -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>محصولات ALOCK</h1>
+            <p>انتخابی از بهترین قفل‌های هوشمند و دیجیتال با تکنولوژی روز دنیا</p>
+        </div>
+    </section>
+
+    <!-- فیلتر و جستجو -->
+    <section class="products-filter">
+        <div class="container">
+            <div class="filter-container">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="جستجوی محصولات...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="filter-options">
+                    <select id="price-filter">
+                        <option value="">مرتب‌سازی بر اساس قیمت</option>
+                        <option value="asc">ارزان‌ترین</option>
+                        <option value="desc">گران‌ترین</option>
+                    </select>
+                    <select id="category-filter">
+                        <option value="">همه دسته‌بندی‌ها</option>
+                        <option value="قفل دیجیتال و دستگیره هوشمند">قفل دیجیتال و دستگیره هوشمند</option>
+                        <option value="قفل اثر انگشتی">قفل اثر انگشتی</option>
+                        <option value="تجهیزات جانبی هوشمند">تجهیزات جانبی هوشمند</option>
+                        <option value="آموزش">آموزش</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- لیست محصولات -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="products-container">
+                <!-- محصولات با JavaScript لود خواهند شد -->
+            </div>
+            <div class="pagination" id="pagination">
+                <!-- صفحه‌بندی با JavaScript ایجاد خواهد شد -->
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="images/alock-logo.png" alt="ALOCK Logo">
+                        <h3>ALOCK</h3>
+                    </div>
+                    <p>شرکت ALOCK با بیش از یک دهه تجربه در زمینه تولید قفل‌های هوشمند و دیجیتال، ارائه‌دهنده راه‌حل‌های امنیتی نوین برای خانه‌ها و کسب‌وکارها می‌باشد.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>دسترسی سریع</h4>
+                    <ul>
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="products.html">محصولات</a></li>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>محصولات پرفروش</h4>
+                    <ul>
+                        <li><a href="#">قفل اثر انگشتی دیجیتال S550</a></li>
+                        <li><a href="#">دستگیره هوشمند تشخیص چهره S300+ Pro</a></li>
+                        <li><a href="#">قفل کمدی اثرانگشتی CF1</a></li>
+                        <li><a href="#">قفل کارتی هتلی</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>تماس با ما</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fas fa-envelope"></i> info@alock.ir</li>
+                        <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳۴</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>کلیه حقوق این وب‌سایت متعلق به شرکت ALOCK می‌باشد. © ۲۰۲۳</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- مودال نمایش جزئیات محصول -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-product-details">
+                <!-- جزئیات محصول در اینجا نمایش داده می‌شود -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

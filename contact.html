@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تماس با ALOCK - پشتیبانی و فروش</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=IranSans&family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- نوار هدر -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/alock-logo.png" alt="ALOCK Logo">
+                        <span>ALOCK</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="products.html">محصولات</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="contact.html" class="active">تماس با ما</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- بخش هیرو تماس -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>تماس با ALOCK</h1>
+            <p>ما آماده پاسخگویی به سوالات و دریافت پیشنهادات شما هستیم</p>
+        </div>
+    </section>
+
+    <!-- اطلاعات تماس -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>تلفن‌های تماس</h3>
+                    <p>فروش: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+                    <p>پشتیبانی: ۰۲۱-۸۷۶۵۴۳۲۱</p>
+                    <p>فکس: ۰۲۱-۱۲۳۴۵۶۷۹</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>آدرس‌های ایمیل</h3>
+                    <p>فروش: sales@alock.ir</p>
+                    <p>پشتیبانی: support@alock.ir</p>
+                    <p>همکاری: info@alock.ir</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>آدرس دفتر مرکزی</h3>
+                    <p>تهران، خیابان ولیعصر، تقاطع طالقانی، پلاک ۱۲۳۴، طبقه ۵، واحد ۱۲</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>ساعات کاری</h3>
+                    <p>شنبه تا چهارشنبه: ۸:۳۰ تا ۱۷:۰۰</p>
+                    <p>پنجشنبه: ۸:۳۰ تا ۱۳:۰۰</p>
+                    <p>جمعه‌ها تعطیل</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فرم تماس و نقشه -->
+    <section class="contact-form-map">
+        <div class="container">
+            <div class="contact-form-container">
+                <div class="contact-form">
+                    <h2>فرم تماس با ما</h2>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">نام و نام خانوادگی</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">آدرس ایمیل</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">شماره تماس</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">موضوع</label>
+                            <select id="subject" name="subject">
+                                <option value="">انتخاب موضوع</option>
+                                <option value="پیشنهاد">پیشنهاد</option>
+                                <option value="انتقاد">انتقاد</option>
+                                <option value="پشتیبانی">پشتیبانی فنی</option>
+                                <option value="فروش">خرید محصول</option>
+                                <option value="سایر">سایر</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">پیام شما</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">ارسال پیام</button>
+                    </form>
+                </div>
+                <div class="contact-map">
+                    <h2>موقعیت روی نقشه</h2>
+                    <div class="map-container">
+                        <!-- در اینجا می‌توانید کد نقشه گوگل قرار دهید -->
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <p>نقشه موقعیت دفتر مرکزی ALOCK</p>
+                            <p>برای نمایش نقشه، کلاس‌های مربوطه را اضافه کنید</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="images/alock-logo.png" alt="ALOCK Logo">
+                        <h3>ALOCK</h3>
+                    </div>
+                    <p>شرکت ALOCK با بیش از یک دهه تجربه در زمینه تولید قفل‌های هوشمند و دیجیتال، ارائه‌دهنده راه‌حل‌های امنیتی نوین برای خانه‌ها و کسب‌وکارها می‌باشد.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>دسترسی سریع</h4>
+                    <ul>
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="products.html">محصولات</a></li>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>محصولات پرفروش</h4>
+                    <ul>
+                        <li><a href="#">قفل اثر انگشتی دیجیتال S550</a></li>
+                        <li><a href="#">دستگیره هوشمند تشخیص چهره S300+ Pro</a></li>
+                        <li><a href="#">قفل کمدی اثرانگشتی CF1</a></li>
+                        <li><a href="#">قفل کارتی هتلی</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>تماس با ما</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fas fa-envelope"></i> info@alock.ir</li>
+                        <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳۴</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>کلیه حقوق این وب‌سایت متعلق به شرکت ALOCK می‌باشد. © ۲۰۲۳</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

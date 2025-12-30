@@ -1,0 +1,12 @@
+# ۱. نصب requirements
+pip install -r requirements.txt
+
+# ۲. اجرای سرور
+python app.py
+
+# یا از اسکریپت راه‌اندازی:
+python run_server.py
+
+
+
+http://localhost:5000
